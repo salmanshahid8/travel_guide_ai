@@ -77,6 +77,11 @@ def load_city_reviews(name):
 
 @app.route("/")
 def home_route():
+    """_summary_
+
+    Returns:
+        _type_: _description_
+    """
     cities = load_cities()
     return render_template("index.html", cities=cities)
 
